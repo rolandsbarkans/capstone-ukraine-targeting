@@ -16,3 +16,6 @@ __pycache__/
 .DS_Store
 
 .vscode/
+
+.env
+data/coherence/raw_zips/
